@@ -1,1 +1,7 @@
-Welcome to the yii wiki!
+Welcome to the Yii github wiki!
+
+For now, only wiki articles related to git and github are hosted here, for the main Yii wiki see: http://www.yiiframework.com/wiki/
+
+# Index
+
+## [Git / Github Workflow](https://github.com/yiisoft/yii/wiki/Git-workflow-for-Yii-contributors)
