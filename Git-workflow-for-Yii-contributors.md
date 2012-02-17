@@ -2,7 +2,7 @@ So you want to contribute to Yii? Great! But to increase the chances of your cha
 
 ## 1. Fork the Yii repository on github and check out your fork to your development environment
 <pre>
-git clone git://github.com/<YOUR-GITHUB-USERNAME>/yii.git
+git clone git://github.com/YOUR-GITHUB-USERNAME/yii.git
 </pre>
 
 ## 2. Add the main Yii repository as an additional git remote called "upstream"
