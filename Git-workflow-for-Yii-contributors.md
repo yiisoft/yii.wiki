@@ -22,7 +22,6 @@ git fetch upstream
 
 Each separate bug fix or change should go in its own branch. Branch names should be descriptive and start with the number of the issue that your code relates to. For example:
 <pre>
-git checkout upstream/master
 git checkout -b 001-name-of-your-branch-goes-here
 </pre>
 
@@ -40,7 +39,7 @@ If your change is a bug fix, rather than an enhancement, use "Bug #001" instead 
 
 Commit your changes with a descriptive commit message, including the ticket number at the start of the message:
 <pre>
-git commit -a -m "001 A brief description of this change goes here"
+git commit -am "001 A brief description of this change goes here"
 </pre>
 
 ## 9. Pull the latest Yii code from upstream into your branch
