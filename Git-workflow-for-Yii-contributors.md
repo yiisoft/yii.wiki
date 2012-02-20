@@ -1,6 +1,7 @@
-So you want to contribute to Yii? Great! But to increase the chances of your changes being accepted quickly, please follow the following steps (the first 2 steps only need to be done the first time you contribute):
+So you want to contribute to Yii? Great! But to increase the chances of your changes being accepted quickly, please follow the following steps (the first 2 steps only need to be done the first time you contribute).
+If you are new to git and github, you might want to first check out [github help](http://help.github.com/), learn git or read something about [gits data model](http://nfarina.com/post/9868516270/git-is-simpler).
 
-## 1. Fork the Yii repository on github and check out your fork to your development environment
+## 1. [Fork](http://help.github.com/fork-a-repo/) the Yii repository on github and clone your fork to your development environment
 <pre>
 git clone git://github.com/YOUR-GITHUB-USERNAME/yii.git
 </pre>
@@ -10,13 +11,14 @@ git clone git://github.com/YOUR-GITHUB-USERNAME/yii.git
 git remote add upstream git://github.com/yiisoft/yii.git
 </pre>
 
-## 3. If you don't already have an open issue for the thing you're working on create one.
+## 3. If you don't already have an open issue for the thing you're working on, create one.
 All new features and bug fixes should have an associated issue to provide a single point of reference for discussion and documentation.
 
 ## 4. Fetch the latest code from the main Yii branch
 <pre>
 git fetch upstream
 </pre>
+You should start at this point for every new contribution to make sure you are working on the latest code.
 
 ## 5. Create a new branch for your feature based on the current Yii master branch
 
@@ -51,10 +53,11 @@ This ensures you have the latest code in your branch before you open your pull r
 
 ## 10. Having resolved any conflicts, push your code to github
 <pre>
-git push origin 001-name-of-your-branch-goes-here
+git push -u origin 001-name-of-your-branch-goes-here
 </pre>
+The `-u` parameter ensures that your branch will now automatically push and pull from the github branch. That means if you type `git push` the next time it will know where to push to.
 
-## 11. Open a pull request against upstream.
+## 11. Open a [pull request](http://help.github.com/send-pull-requests/) against upstream.
 Go to your repository on github and click "Pull Request", choose your branch on the right and enter some more details in the comment box.
 
 ## 12. Someone will review your code
