@@ -3,7 +3,7 @@ If you are new to git and github, you might want to first check out [github help
 
 ### 1. [Fork](http://help.github.com/fork-a-repo/) the Yii repository on github and clone your fork to your development environment
 <pre>
-git clone git://github.com/YOUR-GITHUB-USERNAME/yii.git
+git clone git@github.com:YOUR-GITHUB-USERNAME/yii.git
 </pre>
 
 ### 2. Add the main Yii repository as an additional git remote called "upstream"
