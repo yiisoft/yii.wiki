@@ -40,9 +40,16 @@ If your change is a bug fix, rather than an enhancement, use "Bug #001" instead 
 
 ### 8. Commit your changes
 
-Commit your changes with a descriptive commit message, including the ticket number at the start of the message:
+add the files/changes you want to commit to the [staging area](http://gitref.org/basic/#add) with
 <pre>
-git commit -a -m "001 A brief description of this change goes here"
+git add path/to/my/file.php
+</pre>
+You can use the <code>-p</code> option to select the changes you want to have in your commit.
+
+
+Commit your changes with a descriptive commit message. Make sure to mention the ticket number with #XXX so github will automatically link your commit with the ticket:
+<pre>
+git commit -m "A brief description of this change which fixes #42 goes here"
 </pre>
 
 ### 9. Pull the latest Yii code from upstream into your branch
