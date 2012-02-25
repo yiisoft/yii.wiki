@@ -5,6 +5,7 @@ If you are new to git and github, you might want to first check out [github help
 <pre>
 git clone git@github.com:YOUR-GITHUB-USERNAME/yii.git
 </pre>
+If you have trouble setting up GIT with GitHub in Linux, or are getting errors like "Permission Denied (publickey)", then you must setup your GIT installation to work with GitHub: http://help.github.com/linux-set-up-git/
 
 ### 2. Add the main Yii repository as an additional git remote called "upstream"
 <pre>
