@@ -67,7 +67,7 @@ git push -u origin 001-name-of-your-branch-goes-here
 The `-u` parameter ensures that your branch will now automatically push and pull from the github branch. That means if you type `git push` the next time it will know where to push to.
 
 ### 11. Open a [pull request](http://help.github.com/send-pull-requests/) against upstream.
-Go to your repository on github and click "Pull Request", choose your branch on the right and enter some more details in the comment box.
+Go to your repository on github and click "Pull Request", choose your branch on the right and enter some more details in the comment box. To link the pull request to the issue put anywhere in the pull comment `#999` where 999 is the issue number.
 
 ### 12. Someone will review your code
 Someone will review your code, and you might be asked to make some changes, if so goto 6 (you don't need to open another pull request if your current one is still open). If your code is accepted it will be merged into the main branch and become part of the next Yii release. If not, don't be disheartened, different people need different features and Yii can't be everything to everyone, your code will still be available on github as a reference for people who need it
