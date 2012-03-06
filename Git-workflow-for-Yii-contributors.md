@@ -16,8 +16,6 @@ git remote add upstream git://github.com/yiisoft/yii.git
 ### 3. Make sure there is an issue created for the thing you are working on.
 All new features and bug fixes should have an associated issue to provide a single point of reference for discussion and documentation. Take a few minutes to look through the existing issue list for one that matches the contribution you intend to make. If you find one already on the issue list, then please leave a comment on that issue indicating you intend to work on that item. If you do not find an existing issue matching what you intend to work on, please open a new issue for your item. This will allow the team to review your suggestion, and provide appropriate feedback along the way.
 
-
-
 ### 4. Fetch the latest code from the main Yii branch
 <pre>
 git fetch upstream
@@ -36,11 +34,11 @@ git checkout -b 001-name-of-your-branch-goes-here
 Make sure it works :)
 
 ### 7. Update the CHANGELOG
-Edit the CHANGELOG file to include your change, you should insert this at the top of the file under the "Work in progress" heading, the line in the change log should look like:
-<pre>
-Enh #001: a description of your change goes here (Your Name)
-</pre>
-If your change is a bug fix, rather than an enhancement, use "Bug #001" instead of "Enh #001"
+Edit the CHANGELOG file to include your change, you should insert this at the top of the file under the "Work in progress" heading, the line in the change log should look like one of the following:
+<pre>Bug #999: a description of the bug fix (Your Name)</pre>
+<pre>Enh #999: a description of the enhancement (Your Name)</pre>
+`#999` is the issue number that the `Bug` or `Enh` is referring to.  
+The changelog should be grouped by type (`Bug`,`Enh`) and ordered by issue number.
 
 ### 8. Commit your changes
 
