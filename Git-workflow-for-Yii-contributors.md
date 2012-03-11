@@ -39,6 +39,7 @@ Edit the CHANGELOG file to include your change, you should insert this at the to
 <pre>Enh #999: a description of the enhancement (Your Name)</pre>
 `#999` is the issue number that the `Bug` or `Enh` is referring to.  
 The changelog should be grouped by type (`Bug`,`Enh`) and ordered by issue number.
+For very small fixes, e.g. typos and documentation changes, there is no need to update the CHANGELOG.
 
 ### 8. Commit your changes
 
