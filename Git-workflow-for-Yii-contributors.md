@@ -24,6 +24,8 @@ You should start at this point for every new contribution to make sure you are w
 
 ### 5. Create a new branch for your feature based on the current Yii master branch
 
+> That's very important since you will not be able to submit more than one pull request from your account if you'll use master.
+
 Each separate bug fix or change should go in its own branch. Branch names should be descriptive and start with the number of the issue that your code relates to. If you aren't fixing any particular issue, just skip number. For example:
 <pre>
 git checkout upstream/master
