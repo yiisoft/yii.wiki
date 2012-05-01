@@ -29,7 +29,7 @@ You should start at this point for every new contribution to make sure you are w
 Each separate bug fix or change should go in its own branch. Branch names should be descriptive and start with the number of the issue that your code relates to. If you aren't fixing any particular issue, just skip number. For example:
 <pre>
 git checkout upstream/master
-git checkout -b 001-name-of-your-branch-goes-here
+git checkout -b 999-name-of-your-branch-goes-here
 </pre>
 
 ### 6. Do your magic, write your code
@@ -66,7 +66,7 @@ This ensures you have the latest code in your branch before you open your pull r
 
 ### 10. Having resolved any conflicts, push your code to github
 <pre>
-git push -u origin 001-name-of-your-branch-goes-here
+git push -u origin 999-name-of-your-branch-goes-here
 </pre>
 The `-u` parameter ensures that your branch will now automatically push and pull from the github branch. That means if you type `git push` the next time it will know where to push to.
 
