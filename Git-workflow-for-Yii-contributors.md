@@ -58,6 +58,13 @@ Commit your changes with a descriptive commit message. Make sure to mention the 
 git commit -m "A brief description of this change which fixes #42 goes here"
 </pre>
 
+**Note:** Every change of the Yii codebase on github will be picked up by [Travis CI](http://travis-ci.org) for an automated testrun. This is in an effort to detect regressions early. As we do not wish to overtax this service, we recommend  you to include [`[ci skip]`](http://about.travis-ci.org/docs/user/how-to-skip-a-build/) in any of the commit messages of your pullrequest if all of your changes:
+* only affect javascript, css or image files
+* are updates to the documentation
+* modify fixed strings only (e.g. translation updates)
+
+Doing so will save travis from commencing testruns on changes that are not covered by tests in the first place.
+
 ### 9. Pull the latest Yii code from upstream into your branch
 <pre>
 git pull upstream master
