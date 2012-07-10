@@ -5,3 +5,4 @@ For now, only wiki articles related to git and github are hosted here, for the m
 # Index
 
 ## [Git workflow for Yii contributors](https://github.com/yiisoft/yii/wiki/Git-workflow-for-Yii-contributors)
+## [Russian translation guidelines](https://github.com/yiisoft/yii/wiki/Russian-Translation-Guidelines)
