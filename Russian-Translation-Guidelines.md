@@ -153,3 +153,23 @@
 ===============================
 
 Поскольку периодически в оригинал вносятся изменения, то необходимо следить за актуальностью перевода и своевременно вносить правки.
+
+Для того, чтобы немного упростить данную задачу есть несколько инструментов, а именно `build message` и `build translations report`.
+
+Для использования необходимо перейти в директорию `build` и затем в консоли набрать:
+
+~~~
+build message ../framework/messages/config.php
+build message ../requirements/messages/config.php
+
+build translations report --sourcePath="../docs/guide" --translationPath="../docs/guide/ru" --title="Russian gudie translation report" > report_guide_ru.html
+
+build translations report --sourcePath="../docs/blog" --translationPath="../docs/blog/ru" --title="Russian blog translation report" > report_blog_ru.html
+
+build translations report --sourcePath="../framework/views" --translationPath="../framework/views/ru" --title="Russian framework views translation report" > report_views_ru.html
+~~~
+
+Это даст нам:
+
+1. Обновлённые сообщения фреймворка и страницы проверки требований (полученные файлы нужно просмотреть и обновить).
+2. Три отчёта `report_guide_ru.html`, `report_blog_ru.html`, `report_views_ru.html`. В репозиторий их включать не следует.
