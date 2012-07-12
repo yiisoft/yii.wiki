@@ -5,4 +5,5 @@ For now, only wiki articles related to git, github and development process are h
 # Index
 
 ## [Git workflow for Yii contributors](https://github.com/yiisoft/yii/wiki/Git-workflow-for-Yii-contributors)
-## [Russian translation guidelines](https://github.com/yiisoft/yii/wiki/Russian-Translation-Guidelines)
+## [Documentation translation guidelines](https://github.com/yiisoft/yii/wiki/Documentation-translation-guidelines)
+### [Russian translation guidelines](https://github.com/yiisoft/yii/wiki/Russian-Translation-Guidelines)
