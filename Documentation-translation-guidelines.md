@@ -19,7 +19,7 @@ German, you should save the translated file as `guide/de/database.ar.txt`.
 
 
 
-> MAKE SURE YOU USE UTF> -8 ENCODING WHEN SAVING YOUR TRANSLATION.
+> MAKE SURE YOU USE UTF-8 ENCODING WHEN SAVING YOUR TRANSLATION.
 
 
 
