@@ -136,6 +136,8 @@ build translations report --sourcePath="../framework/views" --translationPath=".
 
 After running it you'll have three reports full of useful info. Don't push these reports into your repository.
 
+> Make sure git is installed and is added to PATH environment variable
+
 How to Synchronize Messages
 ---------------------------
 
