@@ -58,7 +58,7 @@ Commit your changes with a descriptive commit message. Make sure to mention the 
 git commit -m "A brief description of this change which fixes #42 goes here"
 </pre>
 
-**Note:** Every change of the Yii codebase on github will be picked up by [Travis CI](http://travis-ci.org) for an automated testrun. This is in an effort to detect regressions early. As we do not wish to overtax this service, we recommend  you to include [`[ci skip]`](http://about.travis-ci.org/docs/user/how-to-skip-a-build/) in any of the commit messages of your pullrequest if all of your changes:
+**Note:** Every merge to the Yii codebase on github will be picked up by [Travis CI](http://travis-ci.org) for an automated testrun. This is in an effort to detect regressions early. As core team doesn't wish to overtax this service, we are including [`[ci skip]`](http://about.travis-ci.org/docs/user/how-to-skip-a-build/) to merge commit description if all of changes:
 * only affect javascript, css or image files
 * are updates to the documentation
 * modify fixed strings only (e.g. translation updates)
