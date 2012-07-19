@@ -16,6 +16,8 @@ git remote add upstream git://github.com/yiisoft/yii.git
 ### 3. Make sure there is an issue created for the thing you are working on.
 All new features and bug fixes should have an associated issue to provide a single point of reference for discussion and documentation. Take a few minutes to look through the existing issue list for one that matches the contribution you intend to make. If you find one already on the issue list, then please leave a comment on that issue indicating you intend to work on that item. If you do not find an existing issue matching what you intend to work on, please open a new issue for your item. This will allow the team to review your suggestion, and provide appropriate feedback along the way.
 
+> For small changes or documentation issues, you don't need to create an issue, a pull request is enough in this case.
+
 ### 4. Fetch the latest code from the main Yii branch
 <pre>
 git fetch upstream
