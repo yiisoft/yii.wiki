@@ -54,18 +54,10 @@ git add path/to/my/file.php
 </pre>
 You can use the <code>-p</code> option to select the changes you want to have in your commit.
 
-
 Commit your changes with a descriptive commit message. Make sure to mention the ticket number with #XXX so github will automatically link your commit with the ticket:
 <pre>
 git commit -m "A brief description of this change which fixes #42 goes here"
 </pre>
-
-**Note:** Every merge to the Yii codebase on github will be picked up by [Travis CI](http://travis-ci.org) for an automated testrun. This is in an effort to detect regressions early. As core team doesn't wish to overtax this service, we are including [`[ci skip]`](http://about.travis-ci.org/docs/user/how-to-skip-a-build/) to merge commit description if all of changes:
-* only affect javascript, css or image files
-* are updates to the documentation
-* modify fixed strings only (e.g. translation updates)
-
-Doing so will save travis from commencing testruns on changes that are not covered by tests in the first place.
 
 ### 9. Pull the latest Yii code from upstream into your branch
 <pre>
@@ -83,4 +75,12 @@ The `-u` parameter ensures that your branch will now automatically push and pull
 Go to your repository on github and click "Pull Request", choose your branch on the right and enter some more details in the comment box. To link the pull request to the issue put anywhere in the pull comment `#999` where 999 is the issue number.
 
 ### 12. Someone will review your code
-Someone will review your code, and you might be asked to make some changes, if so goto 6 (you don't need to open another pull request if your current one is still open). If your code is accepted it will be merged into the main branch and become part of the next Yii release. If not, don't be disheartened, different people need different features and Yii can't be everything to everyone, your code will still be available on github as a reference for people who need it
+Someone will review your code, and you might be asked to make some changes, if so go to step #6 (you don't need to open another pull request if your current one is still open). If your code is accepted it will be merged into the main branch and become part of the next Yii release. If not, don't be disheartened, different people need different features and Yii can't be everything to everyone, your code will still be available on github as a reference for people who need it.
+
+### Note:
+To detect regressions early every merge to the Yii codebase on github will be picked up by [Travis CI](http://travis-ci.org) for an automated testrun. As core team doesn't wish to overtax this service, [`[ci skip]`](http://about.travis-ci.org/docs/user/how-to-skip-a-build/) will be included to the merge description if the pull request:
+* affect javascript, css or image files only,
+* updates the documentation,
+* modify fixed strings only (e.g. translation updates)
+
+Doing so will save travis from commencing testruns on changes that are not covered by tests in the first place.
