@@ -65,5 +65,7 @@ class Foo
 ### 4.3. Methods
 
 Method names MUST be declared in `camelCase()`.
+
 ### 4.4 Doc blocks
-@param and @var must declare types as boolean, integer, string, array, null.
+
+`@param`, `@var` and `@property` must declare types as `boolean`, `integer`, `string`, `array` or `null`.
