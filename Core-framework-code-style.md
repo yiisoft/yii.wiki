@@ -49,6 +49,8 @@ class Foo
 
 Property names MUST be declared in `camelCase`.
 Property names MUST start with an initial underscore if they are private.
+Private properties MUST start with underscore (private $_someProp).
+
 For example:
 
 ```php
@@ -63,3 +65,5 @@ class Foo
 ### 4.3. Methods
 
 Method names MUST be declared in `camelCase()`.
+### 4.4 Doc blocks
+@param and @var must declare types as boolean, integer, string, array, null.
