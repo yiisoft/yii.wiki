@@ -9,7 +9,7 @@ The following code style is used for Yii 1.x development. If you want to pull-re
 - Class names MUST be declared in `StudlyCaps`.
 - Class constants MUST be declared in all upper case with underscore separators.
 - Method names MUST be declared in `camelCase`.
-- Property names MUST be declared in `camelCase`
+- Property names MUST be declared in `camelCase`.
 - Property names MUST start with an initial underscore if they are private.
 - Indentation uses [Allman style](http://en.wikipedia.org/wiki/Indent_style#Allman_style) with single line expressions on next line, without braces.
 
@@ -52,7 +52,6 @@ class Foo
 
 Property names MUST be declared in `camelCase`.
 Property names MUST start with an initial underscore if they are private.
-Private properties MUST start with underscore (private $_someProp).
 
 For example:
 
