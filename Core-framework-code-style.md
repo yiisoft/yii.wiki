@@ -46,9 +46,19 @@ class Foo
 ```
 ### 4.2. Properties
 
-Property names MUST be declared in `camelCase()`.
+Property names MUST be declared in `camelCase`.
 Property names MUST start with an initial underscore if they are private.
+For example:
 
+```php
+<?php
+class Foo
+{
+    public $publicProp;
+    protected $protectedProp;
+    private $_privateProp;
+}
+```
 ### 4.3. Methods
 
 Method names MUST be declared in `camelCase()`.
