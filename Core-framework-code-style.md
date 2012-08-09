@@ -9,7 +9,7 @@
 - Method names MUST be declared in `camelCase`.
 - Property names MUST be declared in `camelCase`
 - Property names MUST start with an initial underscore if they are private.
-
+- Indentation uses http://en.wikipedia.org/wiki/Indent_style#Allman_style with single line expressions on next line, without braces.
 2. Files
 --------
 
