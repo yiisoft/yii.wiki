@@ -1,3 +1,5 @@
+The following code style is used for Yii 1.x development. If you want to pull-request code into the core, consider using it. We aren't forcing you to use this code style for your application. Feel free to choose what suits you better.
+
 1. Overview
 -----------
 
@@ -10,6 +12,7 @@
 - Property names MUST be declared in `camelCase`
 - Property names MUST start with an initial underscore if they are private.
 - Indentation uses [Allman style](http://en.wikipedia.org/wiki/Indent_style#Allman_style) with single line expressions on next line, without braces.
+
 2. Files
 --------
 
