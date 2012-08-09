@@ -3,6 +3,7 @@
 
 - Files MUST use only `<?php` tags.
 - Files MUST use only UTF-8 without BOM for PHP code.
+- Code MUST use tabs for indenting, not spaces.
 - Class names MUST be declared in `StudlyCaps`.
 - Class constants MUST be declared in all upper case with underscore separators.
 - Method names MUST be declared in `camelCase`.
