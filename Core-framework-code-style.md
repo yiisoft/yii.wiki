@@ -6,6 +6,8 @@
 - Class names MUST be declared in `StudlyCaps`.
 - Class constants MUST be declared in all upper case with underscore separators.
 - Method names MUST be declared in `camelCase`.
+- Property names MUST be declared in `camelCase`
+- Property names MUST start with an initial underscore if they are private.
 
 2. Files
 --------
@@ -42,7 +44,11 @@ class Foo
     const DATE_APPROVED = '2012-06-01';
 }
 ```
+### 4.2. Properties
 
-### 4.2. Methods
+Property names MUST be declared in `camelCase()`.
+Property names MUST start with an initial underscore if they are private.
+
+### 4.3. Methods
 
 Method names MUST be declared in `camelCase()`.
