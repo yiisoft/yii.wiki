@@ -19,6 +19,8 @@ All new features and bug fixes should have an associated issue to provide a sing
 
 > For small changes or documentation issues, you don't need to create an issue, a pull request is enough in this case.
 
+
+
 > Each pull-request should include a single change.
 
 ### 4. Fetch the latest code from the main Yii branch
