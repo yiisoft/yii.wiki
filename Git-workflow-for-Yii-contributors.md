@@ -75,7 +75,7 @@ The `-u` parameter ensures that your branch will now automatically push and pull
 ### 11. Open a [pull request](http://help.github.com/send-pull-requests/) against upstream.
 Go to your repository on github and click "Pull Request", choose your branch on the right and enter some more details in the comment box. To link the pull request to the issue put anywhere in the pull comment `#999` where 999 is the issue number.
 
-> Note that each pull-request should fix a single change.
+> Note that each pull-request should fix a single issue.
 
 ### 12. Someone will review your code
 Someone will review your code, and you might be asked to make some changes, if so go to step #6 (you don't need to open another pull request if your current one is still open). If your code is accepted it will be merged into the main branch and become part of the next Yii release. If not, don't be disheartened, different people need different features and Yii can't be everything to everyone, your code will still be available on github as a reference for people who need it.
