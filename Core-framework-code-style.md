@@ -70,4 +70,4 @@ Method names MUST be declared in `camelCase()`.
 
 ### 4.4 Doc blocks
 
-`@param`, `@var` and `@property` must declare types as `boolean`, `integer`, `string`, `array` or `null`.
+`@param`, `@var`, `@property` and @return must declare types as `boolean`, `integer`, `string`, `array` or `null`.
