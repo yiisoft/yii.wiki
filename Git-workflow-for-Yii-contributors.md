@@ -80,6 +80,10 @@ Go to your repository on github and click "Pull Request", choose your branch on 
 ### 12. Someone will review your code
 Someone will review your code, and you might be asked to make some changes, if so go to step #6 (you don't need to open another pull request if your current one is still open). If your code is accepted it will be merged into the main branch and become part of the next Yii release. If not, don't be disheartened, different people need different features and Yii can't be everything to everyone, your code will still be available on github as a reference for people who need it.
 
+### 13. Cleaning it up
+
+After your code was either accepted or declined you can delete branches you've worked with from your local repository and `origin`.
+
 ### Note:
 To detect regressions early every merge to the Yii codebase on github will be picked up by [Travis CI](http://travis-ci.org) for an automated testrun. As core team doesn't wish to overtax this service, [`[ci skip]`](http://about.travis-ci.org/docs/user/how-to-skip-a-build/) will be included to the merge description if the pull request:
 * affect javascript, css or image files only,
