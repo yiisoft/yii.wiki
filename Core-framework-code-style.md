@@ -12,6 +12,7 @@ The following code style is used for Yii 1.x development. If you want to pull-re
 - Property names MUST be declared in `camelCase`.
 - Property names MUST start with an initial underscore if they are private.
 - Indentation uses [Allman style](http://en.wikipedia.org/wiki/Indent_style#Allman_style) with single line expressions on next line, without braces.
+- Always `elseif` instead of `else if`.
 
 2. Files
 --------
