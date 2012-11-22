@@ -40,7 +40,7 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 ## German
 
 - Mike
-- CeBe
+- CeBe [@cebe](https://github.com/cebe)
 
 ## Greek
 
