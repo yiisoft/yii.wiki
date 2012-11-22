@@ -2,6 +2,20 @@ Currently we're not giving any special permissions to translation team members i
 
 Active members are marked with bold. List format is `Forum ID, github id`.
 
+# Arabic
+
+- Muaid
+
+# Brazilian Portuguese
+
+- _lins
+- mentel
+- davi_alexandre
+- goncin
+- Wanderson
+- Ivan Wilhelm
+- Gustavo
+
 # Russian
 
 - **[samdark](http://www.yiiframework.com/forum/index.php/user/415-samdark/), [@samdark](https://github.com/samdark)**
