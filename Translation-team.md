@@ -1,26 +1,258 @@
 Currently we're not giving any special permissions to translation team members in favour of github pull requests. The list below indicates the current state of translation teams.
 
-Active members are marked with bold. List format is `Forum ID, github id`.
+List format is `Forum ID, github id`. Both forum ID and github ID should be linked, optionally a real name can be specified.
 
-# Arabic
+# Active members
+
+## Arabic
 
 - Muaid
 
-# Brazilian Portuguese
+## Brazilian Portuguese
 
 - _lins
 - mentel
 - davi_alexandre
-- goncin
+- goncin8
 - Wanderson
 - Ivan Wilhelm
 - Gustavo
 
-# Russian
+## Bulgarian
 
-- **[samdark](http://www.yiiframework.com/forum/index.php/user/415-samdark/), [@samdark](https://github.com/samdark)**
+- koleto
+
+## Catalan
+
+- jdl
+
+## Dutch
+
+- Blizz
+- marcovtwout
+
+## French
+
+- kiwisoft
+- locked
+- blaramba
+
+## German
+
+- Mike
+
+## Greek
+
+- dotoree
+- GoofyX
+
+## Hebrew
+
+- Vince
+
+## Hungarian
+
+- Endyl
+- imehesz
+
+## Idonesian
+
+- Kabayan
+- junxiong
+
+## Italian
+
+- lorenzomar
+- aangelo
+- etabeta
+
+## Japanese
+
+- iwasaki
+- mocapapa
+- shuwatto
+- softark
+- morita
+- miata
+
+## Kazakh
+
+- sotrud_nik
+- resurtm, @resurtm
+
+## Korean
+
+- tlenwon
+- jonghwa
+
+## Lithuanian
+
+- Tova
+
+## Norwegian
+
+- eirikhm, @eirikhm
+
+## Polish
+
+- aztech
+- Filip Górczyński
+ 
+
+## Russian
+
+- [samdark](http://www.yiiframework.com/forum/index.php/user/415-samdark/), [@samdark](https://github.com/samdark)
 - andy_s
 - Caveman
+
+## Simplified Chinese
+
+- dongbeta
+- moho
+- sharehua
+- Qiang Wu
+- riverlet
+- HonestQiao
+- rainyjune
+- 燃烧的心
+- thaiki
+
+##  Slovak
+
+- lubosdz
+- funner
+
+## Spanish
+
+- buritica
+- juan-calvo
+- marcanuy
+- sebas
+
+## Swedish
+
+- tri
+
+
+## Tamil
+
+- sapauljoseph
+
+## Ukrainian
+
+- **Borales**
+- m_demchun
+- vitaliy.step
+
+## Vietnamese
+
+- Harry Tang
+
+## Persian
+
+- Bamdadd
+
+# Incative team members
+
+# Bulgarian
+
+- penkomitev
+
+# Czech
+
+- skippy
+
+# Danish
+
+- DNRN
+
+# Dutch
+
+- dalip
+- letscode
+- Maxximus
+- Sacha Telgenhof
+
+# French
+
+- tof
+
+# German
+
+- Ascomae
+- pmatulla
+
+# Hungarian
+
+- ggyorfi
+
+# Idonesian
+
+- rx_sa
+
+# Japanese
+
+- rogue_engineer
+- wjx
+
+# Norwegian
+
+- knut
+
+# Polish
+
+- e_t_k
+
+# Portuguese
+
+- alexweber
+- Flavio
+- jjmf
+- Luiz
+- mnobre
+- raragao
+
+# Romanian
+
+- mishhh
+
+# Russian
+
+- Bethrezen
+- cr0t
+- Konstantin Mirin
+- multif
+- Scott Tiger
+- xenon
+
+# Simplified Chinese
+
+- cr0909
+- dofy
+- dreaminto
+- kran
+- Leric
+- nowgoo
+- tangniyuqi
+
+# Spanish
+
+- ing.espitaleta
+- mercurial
+- PoL
+
+# Traditional Chinese
+
+- clementchen
+
+# Ukrainian
+
+- yugene
+
+# Vietnamese
+
+- hnhuan
+- hung5s
 
 
 # Old list from google code
