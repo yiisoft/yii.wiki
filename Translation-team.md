@@ -4,7 +4,7 @@ Active members are marked with bold. List format is `Forum ID, github id`.
 
 # Russian
 
-- **samdark, [@samdark](https://github.com/samdark)**
+- **[samdark](http://www.yiiframework.com/forum/index.php/user/415-samdark/), [@samdark](https://github.com/samdark)**
 - andy_s
 - Caveman
 
