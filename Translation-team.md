@@ -2,10 +2,11 @@ Currently we're not giving any special permissions to translation team members i
 
 Active members are marked with bold. List format is `Forum ID, github id`.
 
-# Arabic
+# Russian
 
-- Muaid
-
+- **samdark, @samdark**
+- andy_s
+- Caveman
 
 
 # Old list from google code
