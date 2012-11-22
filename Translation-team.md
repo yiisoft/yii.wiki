@@ -140,7 +140,7 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 
 ## Ukrainian
 
-- **Borales**
+- **[Borales](http://www.yiiframework.com/forum/index.php/user/5856-borales/)**, [@Borales](https://github.com/Borales) 
 - m_demchun
 - vitaliy.step
 
