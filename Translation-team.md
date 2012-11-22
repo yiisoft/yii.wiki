@@ -4,7 +4,7 @@ Active members are marked with bold. List format is `Forum ID, github id`.
 
 # Russian
 
-- **samdark, @samdark**
+- **samdark, [@samdark](https://github.com/samdark)**
 - andy_s
 - Caveman
 
