@@ -133,6 +133,7 @@
 - production (mode) — производственный (режим) (см. debug mode). 
 - property — свойство (объекта). 
 - to render — рендерить, формировать. 
+- related, relation — связанный, связь.
 - resolve request — предварительная обработка запроса. 
 - route — маршрут. 
 - row (of the table) — строка (таблицы). 
