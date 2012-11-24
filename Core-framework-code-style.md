@@ -71,4 +71,4 @@ Method names MUST be declared in `camelCase()`.
 
 ### 4.4 Doc blocks
 
-`@param`, `@var`, `@property` and `@return` must declare types as `boolean`, `integer`, `string`, `array` or `null`.
+`@param`, `@var`, `@property` and `@return` must declare types as `boolean`, `integer`, `string`, `array` or `null`. You can use a class names as well such as `CModel` or `CActiveRecord`. For a typed arrays use `ClassName[]`.
