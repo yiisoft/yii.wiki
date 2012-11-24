@@ -11,7 +11,7 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 ## Brazilian Portuguese
 
 - _lins
-- mentel
+- [Rodrigo Coelho](http://www.yiiframework.com/forum/index.php/user/6239-rodrigo-coelho/) (mentel), [@rcoelho](https://github.com/rcoelho/)
 - davi_alexandre
 - goncin8
 - Wanderson
