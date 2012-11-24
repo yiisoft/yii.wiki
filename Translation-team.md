@@ -72,7 +72,7 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 - iwasaki
 - mocapapa
 - shuwatto
-- softark
+- softark, [@softark](https://github.com/softark)
 - morita
 - miata
 
