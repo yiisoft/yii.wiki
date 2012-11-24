@@ -86,19 +86,18 @@ Testing Translations
 --------------------
 
 
-You can use the included application ([currenlty it's still in yiidoc project](http://code.google.com/p/yiidoc/)) to test your translations online.
-To access the application, the whole checked out folder should be placed
-under a Web-accessible folder. For example, `yiidoc`.
-And you can then access the Guide via:
+You can use the included application to test your translations online.
+To access the application, point your webserver root to `docs` directory.
+Then you can then access the Guide via:
 
 ~~~
-http://hostname/path/to/yiidoc/index.php?r=guide
+http://hostname/index.php?r=guide
 ~~~
 
 or the Blog tutorial via:
 
 ~~~
-http://hostname/path/to/yiidoc/index.php?r=blog
+http://hostname/index.php?r=blog
 ~~~
 
 
