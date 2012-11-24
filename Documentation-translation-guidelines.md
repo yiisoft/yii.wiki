@@ -170,43 +170,19 @@ Directory Structure
 -------------------
 
 ~~~
-blog/            the blog tutorial
-	source/      the original blog text (read-only)
-	<lang>/      translation of the blog in a language
+blog/            the blog tutorial (English)
+	<lang>/      translation of the blog into <lang> language
 
-
-guide/           the definitive guide
-	source/      the original guide text (read-only)
-	<lang>/      translation of the guide in a language
-
-
-messages/        the Yii core messages
-	<lang>/      translation of the messages in a language
-
-
-views/
-	source/      the original system view files (read-only)
-	<lang>/      translation of the views in a language
-
-
-requirements/
-	messages/    the messages for requirement checker
-		<lang>/  translation of the messages in a language
-	views/       the view files for requirement checker
-		source/  the original view files (read-only)
-		<lang>/  translation of the views in a language
-
-
-framework/       the Yii framework directory (read-only)
+guide/           the definitive guide (English)
+	<lang>/      translation of the guide into <lang> language
 ~~~
 
 
-
-The following directories and folders are for the included
-Web application. Do not translate them.
+The following directories and folders are for the doc viewer Web application.
+Do not translate them.
 
 ~~~
 css/
-protected/
+viewer/
 index.php
 ~~~
