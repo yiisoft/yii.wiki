@@ -83,6 +83,11 @@ Someone will review your code, and you might be asked to make some changes, if s
 ### 13. Cleaning it up
 
 After your code was either accepted or declined you can delete branches you've worked with from your local repository and `origin`.
+<pre>
+git checkout master
+git branch -D 999-name-of-your-branch-goes-here
+git push origin --delete 999-name-of-your-branch-goes-here
+</pre>
 
 ### Note:
 To detect regressions early every merge to the Yii codebase on github will be picked up by [Travis CI](http://travis-ci.org) for an automated testrun. As core team doesn't wish to overtax this service, [`[ci skip]`](http://about.travis-ci.org/docs/user/how-to-skip-a-build/) will be included to the merge description if the pull request:
