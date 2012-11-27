@@ -72,7 +72,7 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 - iwasaki
 - mocapapa
 - shuwatto
-- softark, [@softark](https://github.com/softark)
+- [softark](http://www.yiiframework.com/forum/index.php/user/13986-softark/), [@softark](https://github.com/softark)
 - morita
 - miata
 
@@ -153,7 +153,7 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 
 - Bamdadd
 
-# Incative team members
+# Inactive team members
 
 # Bulgarian
 
