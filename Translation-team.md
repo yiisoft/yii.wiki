@@ -31,6 +31,10 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 - Blizz
 - marcovtwout
 
+## Finnish
+
+- [janisto](http://www.yiiframework.com/forum/index.php/user/20518-janisto/), [@janisto](https://github.com/janisto)
+
 ## French
 
 - kiwisoft
