@@ -31,8 +31,8 @@ PHP code MUST use only UTF-8 without BOM.
 
 Class names MUST be declared in `StudlyCaps`. Core classes should be prefixed with `C`. For example, `CController`, `CWidget`. Application and extension classes should not use `C` as prefix. For extensions it's common to use `E`.
 
-4. Class Constants, Properties, and Methods
--------------------------------------------
+4. Classes
+----------
 
 The term "class" refers to all classes and interfaces here.
 
@@ -72,3 +72,8 @@ Method names MUST be declared in `camelCase()`.
 ### 4.4 Doc blocks
 
 `@param`, `@var`, `@property` and `@return` must declare types as `boolean`, `integer`, `string`, `array` or `null`. You can use a class names as well such as `CModel` or `CActiveRecord`. For a typed arrays use `ClassName[]`.
+
+### 4.5 Constructors
+
+- `__construct` should be used instead of PHP 4 style constructors.
+- When instantiating class it should be `new MyClass();` instead of `new MyClass;`.
