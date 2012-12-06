@@ -82,8 +82,8 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 
 ## Kazakh
 
-- sotrud_nik
-- resurtm, @resurtm
+- [sotrud_nik](http://www.yiiframework.com/forum/index.php/user/38102-baurzhan/), [@crayxt](https://github.com/crayxt)
+- [resurtm](http://www.yiiframework.com/forum/index.php/user/9061-resurtm/), [@resurtm](https://github.com/resurtm)
 
 ## Korean
 
