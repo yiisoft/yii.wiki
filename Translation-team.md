@@ -109,6 +109,7 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 - [samdark](http://www.yiiframework.com/forum/index.php/user/415-samdark/), [@samdark](https://github.com/samdark)
 - andy_s
 - Caveman
+- [resurtm](http://www.yiiframework.com/forum/index.php/user/9061-resurtm/), [@resurtm](https://github.com/resurtm)
 
 ## Simplified Chinese
 
