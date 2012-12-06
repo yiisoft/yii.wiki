@@ -126,7 +126,7 @@ How to Synchronize the Guide and the Blog
 In order to check if your translation is up to date and get info about what should be updated you should run the following commands (example is for Russian translation):
 
 ~~~
-build translations report --sourcePath="../docs/guide" --translationPath="../docs/guide/ru" --title="Russian gudie translation report" > report_guide_ru.html
+build translations report --sourcePath="../docs/guide" --translationPath="../docs/guide/ru" --title="Russian guide translation report" > report_guide_ru.html
 
 build translations report --sourcePath="../docs/blog" --translationPath="../docs/blog/ru" --title="Russian blog translation report" > report_blog_ru.html
 
