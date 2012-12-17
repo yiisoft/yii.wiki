@@ -34,6 +34,7 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 ## Finnish
 
 - [janisto](http://www.yiiframework.com/forum/index.php/user/20518-janisto/), [@janisto](https://github.com/janisto)
+- [@lliehu](https://github.com/lliehu)
 
 ## French
 
