@@ -164,7 +164,7 @@
 build message ../framework/messages/config.php
 build message ../requirements/messages/config.php
 
-build translations report --sourcePath="../docs/guide" --translationPath="../docs/guide/ru" --title="Russian gudie translation report" > report_guide_ru.html
+build translations report --sourcePath="../docs/guide" --translationPath="../docs/guide/ru" --title="Russian guide translation report" > report_guide_ru.html
 
 build translations report --sourcePath="../docs/blog" --translationPath="../docs/blog/ru" --title="Russian blog translation report" > report_blog_ru.html
 
