@@ -25,6 +25,7 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 ## Catalan
 
 - jdl
+- [@ArnauAregall](https://github.com/ArnauAregall)
 
 ## Dutch
 
