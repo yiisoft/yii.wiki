@@ -38,6 +38,8 @@ git checkout -b 999-name-of-your-branch-goes-here
 ### 6. Do your magic, write your code
 Make sure it works :)
 
+Unit tests are always welcome. Tested and well covered code greatly simplifies the task of checking your contributions. Failing unit tests as issue description are also accepted.
+
 ### 7. Update the CHANGELOG
 Edit the CHANGELOG file to include your change, you should insert this at the top of the file under the "Work in progress" heading, the line in the change log should look like one of the following:
 <pre>Bug #999: a description of the bug fix (Your Name)</pre>
