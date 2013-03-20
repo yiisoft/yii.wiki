@@ -17,6 +17,7 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 - Wanderson
 - Ivan Wilhelm
 - Gustavo
+- [Alan Willms](http://www.yiiframework.com/forum/index.php/user/26596-dyulax/), [@alanwillms](https://github.com/alanwillms/)
 
 ## Bulgarian
 
