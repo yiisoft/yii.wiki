@@ -63,7 +63,7 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 - Endyl
 - imehesz
 
-## Idonesian
+## Indonesian
 
 - Kabayan
 - junxiong
@@ -195,7 +195,7 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 
 - ggyorfi
 
-# Idonesian
+# Indonesian
 
 - rx_sa
 
@@ -290,8 +290,8 @@ Status  Language              Forum ID            Google Account              Le
   active  Hebrew                Vince               vadimg88                    Yes
   active  Hungarian             Endyl               slemmer.balazs
   active  Hungarian             imehesz             imehesz
-  active  Idonesian             Kabayan             ade999                      Yes
-  active  Idonesian             junxiong            garry3peace
+  active  Indonesian            Kabayan             ade999                      Yes
+  active  Indonesian            junxiong            garry3peace
   active  Italian               lorenzomar          marzullo.lorenzo@gmail.com
   active  Italian               aangelo             antonio.angelo@gmail.com
   active  Italian               etabeta             fabio.ingala
@@ -345,7 +345,7 @@ inactive  French                tof                 christophe.boulain
 inactive  German                Ascomae             ckuetbach
 inactive  German                pmatulla            peter.matulla
 inactive  Hungarian             ggyorfi             ggyorfi
-inactive  Idonesian             rx_sa               santosa.eric
+inactive  Indonesian            rx_sa               santosa.eric
 inactive  Japanese              rogue_engineer      hideo.fukumori
 inactive  Japanese              wjx                 s01master@yahoo.co.jp
 inactive  Norwegian             knut                knut.urdalen
