@@ -103,9 +103,8 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 
 ## Polish
 
-- aztech
+- [aztech](http://www.yiiframework.com/forum/index.php/user/212-aztech/), [@aztech](https://github.com/aztech)
 - Filip Górczyński
- 
 
 ## Russian
 
@@ -209,7 +208,6 @@ List format is `Forum ID, github id`. Both forum ID and github ID should be link
 - knut
 
 # Polish
-
 - e_t_k
 
 # Portuguese
